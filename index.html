@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitPlan — dit personlige træningsprogram">
+  <title>FitPlan 💪</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+</head>
+<body style="background:#08080e">
+<div id="app">
+
+  <!-- ── Sidebar (desktop) ──────────────────────────────── -->
+  <nav id="sidebar">
+    <div class="logo">Fit<span>Plan</span></div>
+    <div class="sidebar-nav" id="sidebar-nav">
+      <!-- filled by JS -->
+    </div>
+  </nav>
+
+  <!-- ── Main content ──────────────────────────────────── -->
+  <main id="main">
+
+    <!-- Onboarding -->
+    <div class="view" id="view-onboarding"></div>
+
+    <!-- Dashboard -->
+    <div class="view" id="view-dashboard"></div>
+
+    <!-- Træningsprogram -->
+    <div class="view" id="view-program"></div>
+
+    <!-- Øvelsesbibliotek -->
+    <div class="view" id="view-library"></div>
+
+    <!-- Kalorier & Makro -->
+    <div class="view" id="view-calories"></div>
+
+    <!-- Fremgang -->
+    <div class="view" id="view-progress"></div>
+
+  </main>
+
+  <!-- ── Bottom nav (mobile) ───────────────────────────── -->
+  <nav id="bottom-nav">
+    <!-- filled by JS -->
+  </nav>
+
+</div>
+
+<!-- Modal overlay -->
+<div id="modal-overlay">
+  <div class="modal" id="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-header">
+      <span class="modal-title" id="modal-title">Detaljer</span>
+      <button class="icon-btn" id="modal-close">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer" id="modal-footer" style="display:none"></div>
+  </div>
+</div>
+
+<!-- Toast container -->
+<div id="toast-container"></div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
